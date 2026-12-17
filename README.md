@@ -1,1 +1,1 @@
-# Colorimetric-Fruit-Maturity-Estimation-for-LLM-Driven-Harvest-Decision-Support
+# HARVEST: LLM-Driven Harvest Decision Support Based on Colorimetric Crop Maturity Estimation Across Multiple Crops
