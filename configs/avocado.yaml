@@ -1,4 +1,4 @@
-# Avocado: Hass Avocado Ripening Photographic Dataset, lightbox images. Table 1.
+# Avocado: Hass Avocado Ripening Photographic Dataset, lightbox images.
 crop: Avocado                 # crop name written into the LLM prompt
 unit: d                       # capture time, day of storage
 file_pattern: '^(ag\d+)_d(\d+)_\d+\.jpg$'
@@ -10,12 +10,12 @@ segmentation:                 # white lightbox, SAM3 not used
 
 density:
   grid_nodes: 150
-  h_candidates: [0.01, 2.0, 100]   # np.linspace(start, stop, count)
+  h_candidates: [0.01, 5.0, 40]   # np.linspace(start, stop, count)
   folds: 5
-  h_star: 0.715
+  h_star: 0.778
 
 stages:
-  eta: 0.30
+  eta: 0.55                 # K = 2 stages for 0.5423 < eta <= 0.5842
 
 window:
   W: 3

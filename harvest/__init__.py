@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def load_config(crop):
-    """Settings of Table 1 for 'strawberry' or 'avocado'."""
+    """Settings for 'strawberry' or 'avocado'."""
     with open(ROOT / "configs" / f"{crop}.yaml") as f:
         return yaml.safe_load(f)
 

@@ -51,7 +51,8 @@ if not points:
 
 est = [traj.remaining_time(q) for q in points]
 taus, segments = np.array([e[0] for e in est]), np.array([e[1] for e in est])
-print(f"Ripening trajectory: K = {traj.K} stages, T = {np.round(traj.T, 1)} {u}")
+T = ", ".join(f"{t:.1f}" for t in traj.T)
+print(f"Ripening trajectory: K = {traj.K} stages, T = {T} {u}")
 for name, q, (tau, k, s, _) in zip(names, points, est):
     print(f"  {name:<30} (a*, b*) = ({q[0]:6.2f}, {q[1]:6.2f})  segment {k + 1}  tau = {tau:6.1f} {u}")
 

@@ -1,4 +1,4 @@
-# Strawberry: Growing Strawberries Dataset (GSD), camera RGB-1, 2021 season. Table 1.
+# Strawberry: Growing Strawberries Dataset (GSD), camera RGB-1, 2021 season.
 crop: Strawberries            # crop name written into the LLM prompt
 unit: h                       # capture time, hours since the first image of each strawberry
 file_pattern: '^(st\d+)_h(\d+)\.jpg$'
@@ -13,12 +13,12 @@ segmentation:
 
 density:
   grid_nodes: 150
-  h_candidates: [0.01, 5.0, 100]   # np.linspace(start, stop, count)
+  h_candidates: [0.01, 5.0, 40]   # np.linspace(start, stop, count)
   folds: 5
-  h_star: 1.975
+  h_star: 2.185
 
 stages:
-  eta: 0.25
+  eta: 0.35                 # K = 3 stages for 0.3497 < eta <= 0.3608
 
 window:
   W: 33

@@ -1,0 +1,5 @@
+The current state of the batch shows that only 6.1% of the fruits are ready to be harvested now, with 54.5% in Stage 1 and 39.4% in Stage 2. This means most of the strawberries are still developing and will not be ripe for immediate picking.
+
+The optimal time to harvest is exactly 132 hours from now, when 15 out of the 33 fruits (45.5%) will be ready. Harvesting at this precise moment ensures that you collect a significant portion of your crop with minimal waste. By waiting until 132 hours, you can avoid harvesting 9 fruits that are still unripe and 9 that might have overripened by the time they reach their peak.
+
+To achieve the best market price, it is crucial to harvest within the window from 116 to 148 hours. Harvesting at the optimal time of 132 hours will provide uniform fruit size and ripeness, which are key factors for a good market price. Harvesting too early would leave unripe fruits with no commercial value, while harvesting later could result in overripe or spoiled strawberries that have lost their marketability. Therefore, adhering to the recommended harvest time is essential for maximizing your yield's quality and economic value.

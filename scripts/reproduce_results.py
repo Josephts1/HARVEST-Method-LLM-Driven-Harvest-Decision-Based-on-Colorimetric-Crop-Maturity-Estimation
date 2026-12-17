@@ -1,7 +1,7 @@
-"""Reproduces the numbers of the paper for one crop from the .npy files in data/.
+"""Reproduces the results of one crop from the .npy files in data/.
 
-    python scripts/reproduce_paper.py --crop strawberry          # Table 2, Table 3, harvest window
-    python scripts/reproduce_paper.py --crop strawberry --cv     # also h* (Sec. 3.2, Fig. 3)
+    python scripts/reproduce_results.py --crop strawberry          # stages, validation, harvest window
+    python scripts/reproduce_results.py --crop strawberry --cv     # also h* (Sec. 3.2, Fig. 3)
 """
 import argparse
 import sys
@@ -40,8 +40,8 @@ info = traj.info
 r = np.sort([reg["r"] for reg in info["regions"]])[::-1]
 above, below = r[r >= eta].min(), r[r < eta].max()
 print(f"{len(r)} concave regions, highest r = {np.round(r[:6], 3)}")
-print(f"K = {traj.K} for {below:.3f} < eta <= {above:.3f} (eta = {eta})")
-print(f"\nTable 2, h* = {h:.3f}, eta = {eta}, times in {u}")
+print(f"K = {traj.K} for {below:.4f} < eta <= {above:.4f} (eta = {eta})")
+print(f"\nStage centroids and transition durations, h* = {h:.3f}, eta = {eta}, times in {u}")
 print(f"{'Stage':<6}{'(a, b)':>18}{'r_j':>8}{'|I_j|':>7}{'m_j':>8}   IQR")
 for k, s in enumerate(info["stages"], start=1):
     print(f"C{k:<5}({s['c'][0]:7.2f}, {s['c'][1]:6.2f}){s['r']:8.3f}{s['n']:7d}{s['median']:8.1f}"
@@ -51,7 +51,7 @@ print(f"  {np.mean(info['point_labels'] > 0) * 100:.1f}% of the representations 
 
 # Sec. 3.6, validation from the first image against the last one
 Q, tq, qid = load_points(args.crop, "validation")
-print(f"\nTable 3, times in {u}")
+print(f"\nValidation, first image against last image, times in {u}")
 print(f"{'Sample':<8}{'tM-t0':>8}{'tau(q0)':>9}{'tau(qM)':>9}{'e_s':>7}{'e_t':>8}")
 rows, firsts = [], []
 for sid in dict.fromkeys(qid):
