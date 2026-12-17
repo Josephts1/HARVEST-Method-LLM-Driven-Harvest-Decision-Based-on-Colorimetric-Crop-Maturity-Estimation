@@ -1,0 +1,11 @@
+numpy
+scipy
+scikit-learn
+opencv-python
+pyyaml
+requests
+matplotlib
+pillow
+# only for whole-plant images (SAM3)
+ultralytics>=8.3.237
+torch

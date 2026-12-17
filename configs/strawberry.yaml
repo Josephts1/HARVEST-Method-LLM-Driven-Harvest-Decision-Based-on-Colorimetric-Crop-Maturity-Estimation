@@ -1,0 +1,30 @@
+# Strawberry: Growing Strawberries Dataset (GSD), camera RGB-1, 2021 season. Table 1.
+crop: Strawberries            # crop name written into the LLM prompt
+unit: h                       # capture time, hours since the first image of each strawberry
+file_pattern: '^(st\d+)_h(\d+)\.jpg$'
+
+segmentation:
+  sam3_prompt: strawberry berry flesh
+  sam3_conf: 0.15
+  sam3_iou: 0.70
+  theta_w: 200
+  theta_s: 30
+  min_pixels: 200
+
+density:
+  grid_nodes: 150
+  h_candidates: [0.01, 5.0, 100]   # np.linspace(start, stop, count)
+  folds: 5
+  h_star: 1.975
+
+stages:
+  eta: 0.25
+
+window:
+  W: 33
+  step: 12
+
+llm:
+  model: qwen2.5:7b
+  url: http://localhost:11434/api/chat
+  seed: 42

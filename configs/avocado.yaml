@@ -1,0 +1,27 @@
+# Avocado: Hass Avocado Ripening Photographic Dataset, lightbox images. Table 1.
+crop: Avocado                 # crop name written into the LLM prompt
+unit: d                       # capture time, day of storage
+file_pattern: '^(ag\d+)_d(\d+)_\d+\.jpg$'
+
+segmentation:                 # white lightbox, SAM3 not used
+  theta_w: 200
+  theta_s: 30
+  min_pixels: 200
+
+density:
+  grid_nodes: 150
+  h_candidates: [0.01, 2.0, 100]   # np.linspace(start, stop, count)
+  folds: 5
+  h_star: 0.715
+
+stages:
+  eta: 0.30
+
+window:
+  W: 3
+  step: 1
+
+llm:
+  model: qwen2.5:7b
+  url: http://localhost:11434/api/chat
+  seed: 42
